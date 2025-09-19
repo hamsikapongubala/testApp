@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="display">
+            <input type="text" id="display" readonly aria-label="Calculator display">
+        </div>
+        <div class="buttons">
+            <button class="btn clear" onclick="clearDisplay()" aria-label="Clear all">C</button>
+            <button class="btn delete" onclick="deleteLast()" aria-label="Delete last character">⌫</button>
+            <button class="btn operator" onclick="appendToDisplay('/')" aria-label="Divide">÷</button>
+            <button class="btn operator" onclick="appendToDisplay('*')" aria-label="Multiply">×</button>
+            
+            <button class="btn number" onclick="appendToDisplay('7')" aria-label="Seven">7</button>
+            <button class="btn number" onclick="appendToDisplay('8')" aria-label="Eight">8</button>
+            <button class="btn number" onclick="appendToDisplay('9')" aria-label="Nine">9</button>
+            <button class="btn operator" onclick="appendToDisplay('-')" aria-label="Subtract">-</button>
+            
+            <button class="btn number" onclick="appendToDisplay('4')" aria-label="Four">4</button>
+            <button class="btn number" onclick="appendToDisplay('5')" aria-label="Five">5</button>
+            <button class="btn number" onclick="appendToDisplay('6')" aria-label="Six">6</button>
+            <button class="btn operator" onclick="appendToDisplay('+')" aria-label="Add">+</button>
+            
+            <button class="btn number" onclick="appendToDisplay('1')" aria-label="One">1</button>
+            <button class="btn number" onclick="appendToDisplay('2')" aria-label="Two">2</button>
+            <button class="btn number" onclick="appendToDisplay('3')" aria-label="Three">3</button>
+            <button class="btn equals" onclick="calculate()" rowspan="2" aria-label="Equals">=</button>
+            
+            <button class="btn number zero" onclick="appendToDisplay('0')" aria-label="Zero">0</button>
+            <button class="btn decimal" onclick="appendToDisplay('.')" aria-label="Decimal point">.</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
